@@ -8,14 +8,14 @@
 
 On 16 December 2026, 35,554 food businesses were waiting for a first inspection, including 6,520 restaurants and cafes and 3,435 takeaways. 68% list a street address. The newest entries come first.
 
-**Try it now →** [apify.com/Turboextract/uk-new-food-businesses](https://apify.com/Turboextract/uk-new-food-businesses)
+> **Not in the Apify Store yet.** The actor is built and tested, and the Store page opens once it is published. Until then the links to it will not work. See [our other public data tools](https://apify.com/turboextract).
 
 ---
 
 ## Why this exists
 
 - The official site shows ratings one business at a time.
-- The API returns all 600,000 rated businesses unless you know how to ask for the unrated ones.
+- The API mixes rated and unrated businesses unless you know how to ask for the unrated ones.
 - There is no registration date, so the newest entries are hard to spot.
 - Wholesalers, insurers and EPOS firms want new food businesses every week.
 
