@@ -1,0 +1,53 @@
+[
+  {
+    "businessName": "Cod \\& Co",
+    "businessType": "Takeaway/sandwich shop",
+    "address": "Cod And Co, 14 Hendon Road, Sunderland",
+    "postcode": "SR1 2JD",
+    "localAuthority": "Sunderland",
+    "region": "North East",
+    "ratingStatus": "Awaiting first inspection",
+    "scheme": "Food Hygiene Rating Scheme",
+    "latitude": 54.9051082,
+    "longitude": -1.3709211,
+    "councilEmail": "public.health@sunderland.gov.uk",
+    "councilWebsite": "http://www.sunderland.gov.uk",
+    "councilReference": "000489-26",
+    "fhrsId": 2025709,
+    "ratingUrl": "https://ratings.food.gov.uk/business/2025709"
+  },
+  {
+    "businessName": "Brothers Fresh Ltd",
+    "businessType": "Retailers - other",
+    "address": "Brothers Fresh, 31 - 33 Villette Road, Sunderland",
+    "postcode": "SR2 8RH",
+    "localAuthority": "Sunderland",
+    "region": "North East",
+    "ratingStatus": "Awaiting first inspection",
+    "scheme": "Food Hygiene Rating Scheme",
+    "latitude": 54.8953012,
+    "longitude": -1.3721654,
+    "councilEmail": "public.health@sunderland.gov.uk",
+    "councilWebsite": "http://www.sunderland.gov.uk",
+    "councilReference": "000482-26",
+    "fhrsId": 2025708,
+    "ratingUrl": "https://ratings.food.gov.uk/business/2025708"
+  },
+  {
+    "businessName": "Cherry On Top",
+    "businessType": "Restaurant/Cafe/Canteen",
+    "address": "206 Chester Road, Sunderland",
+    "postcode": "SR4 7HE",
+    "localAuthority": "Sunderland",
+    "region": "North East",
+    "ratingStatus": "Awaiting first inspection",
+    "scheme": "Food Hygiene Rating Scheme",
+    "latitude": 54.9021196,
+    "longitude": -1.4020633,
+    "councilEmail": "public.health@sunderland.gov.uk",
+    "councilWebsite": "http://www.sunderland.gov.uk",
+    "councilReference": "000479-26",
+    "fhrsId": 2025706,
+    "ratingUrl": "https://ratings.food.gov.uk/business/2025706"
+  }
+]
